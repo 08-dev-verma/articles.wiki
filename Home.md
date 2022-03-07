@@ -1,7 +1,7 @@
-# Ember JS
-## Introduction
+###  Ember JS
+### Introduction
 Ember.js is a free JavaScript client-side framework for designing web apps that is open source. It is a component-service framework that focuses on the overall online application development experience, eliminating minor variations between apps while remaining a current and lightweight overlay on top of native JavaScript. What does a component-service framework mean? Components, like those provided by other front-end frameworks like React, Vue, and Angular, are separate bundles of action, style, and HTML.
-## Use cases
+### Use cases
 EmberJS is a good choice for apps that want to have one or both of the following characteristics:
 
 1. Single-page apps, such as native-like web apps and progressive web apps (PWAs)
@@ -11,7 +11,7 @@ EmberJS is a good choice for apps that want to have one or both of the following
     1. "Best practices" supported by the community enable speedier long-term development.
 
     2. Ember features well-defined norms that are beneficial for enforcing uniformity and assisting team members in swiftly catching up.
-## Installing the Ember tooling
+### Installing the Ember tooling
 Ember builds and scaffolds sections of your application using a command-line interface (CLI) tool.
 
 1.  Before you can install `ember-cli`, you'll need to have node and npm installed. If you don't already have node and npm installed, go here to learn how to do so.
@@ -90,7 +90,7 @@ In your terminal, type the following command while within the `todomvc` director
 
 The development server is available at `http://localhost:4200`, which you can use to see how far your work has progressed.
 
-##  Difference between React JS, Angular JS,  Ember JS, and Vue JS
+###  Difference between React JS, Angular JS,  Ember JS, and Vue JS
 
 | Attributes | React JS | Angular JS | Ember JS | Vue JS |
 | :---: | :---: | :---: | :---: | :---: |
@@ -110,7 +110,7 @@ The development server is available at `http://localhost:4200`, which you can us
 |**Best attraction**| Virtual DOM | Oldest Framework | Principals First | Combination of React & Angular |
 | **Companies using** | Used by Facebook, Uber, Netflix, Twitter, Reddit, Paypal, Walmart, & others | Used by Google, Forbes, Wix, & weather.com | Netflix, LinkedIn, Sony & many more. | Used by Alibaba. Baidu, GitLab, & others |
 
-##  Advantages of Ember JS
+###  Advantages of Ember JS
 * 	Ember JS comes with a powerful data layer that works well with Java.
 * 	It comes with an object model that describes the underlying data and makes key-value observation easier.
 * 	The URL is supported by Ember JS. You also get user-friendly documentation and an API.
@@ -118,12 +118,12 @@ The development server is available at `http://localhost:4200`, which you can us
 * 	Ember JS is the greatest framework to work with for long-term thinkers since it provides stability without stagnation.
 * 	Ember JS has a quick boot time that aids server-side rendering, allowing search engines, curl, and other scrapers to access your project. 
 
-## Disadvantages of Ember JS
+### Disadvantages of Ember JS
 * 	When using Ember JS, you may come across a lot of old stuff that isn't working anymore.
 * 	When dealing with the Ember Js framework, you can't reuse the components.
 * 	Ember JS is one of the heaviest and most strict frameworks available.
 * 	It isn't appropriate for smaller tasks.
-##  Conclusion        
+###  Conclusion        
 Ember JS allows us to focus on building amazing applications without worrying about the massive overhead that is required to keep an application up and running and it makes life so much easier when we work with complex data in Node.
 
 This is only a small snippet of what you can do with Ember JS, but you have to try it out yourself to see the full power that Ember JS has to offer.
