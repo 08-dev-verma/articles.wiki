@@ -4,12 +4,13 @@ Ember.js is a free JavaScript client-side framework for designing web apps that 
 ## Use cases
 EmberJS is a good choice for apps that want to have one or both of the following characteristics:
 
-1. 	Single-page apps, such as native-like web apps and progressive web apps (PWAs)
-   * 	Ember performs best when it is used to build your complete application's front end.
-2.  Improving technology stack cohesion across many teams
-  * "Best practices" supported by the community enable speedier long-term development.
+1. Single-page apps, such as native-like web apps and progressive web apps (PWAs)
+    1. Ember performs best when it is used to build your complete application's front end..
 
-  * Ember features well-defined norms that are beneficial for enforcing uniformity and assisting team members in swiftly catching up.
+2. Improving technology stack cohesion across many teams
+    1. "Best practices" supported by the community enable speedier long-term development.
+
+    2. Ember features well-defined norms that are beneficial for enforcing uniformity and assisting team members in swiftly catching up.
 ## Installing the Ember tooling
 Ember builds and scaffolds sections of your application using a command-line interface (CLI) tool.
 
@@ -93,21 +94,21 @@ The development server is available at `http://localhost:4200`, which you can us
 
 | Attributes | React JS | Angular JS | Ember JS | Vue JS |
 | :---: | :---: | :---: | :---: | :---: |
-| type | Library to build UI | A framework | A framework | A framework |
-| Why choose? |	If you like all things JavaScript | If you love TypeScript | If you like all things JavaScript | Easy JavaScript & HTML |
-| Backed By | Facebook | Google | Community | Community | 
-| Performance |	Excellent | Fine | Slow in Rendering | Excellent |
-| Data Binding | One way | Two way | Two way | Two way |
-| Widely used for | Modern web & native app development (IOS and Android) | Large-scale and feature-rich app development | Web app development | Web and SPAs development |
-| Learning Curve | Easier than Angular | A steep learning curve | A steep learning curve | Small leaming curve |
-| Model | Based on virtual DOM (flux) |	Based on MVC | Based on MVVM | Based on virtual DOM (flux) |
-| Community Support | Facebook developers community | A large community of developers & supporters | A small community of developers | Open-source project sponsored through crowd-sourcing |
-| Development  Speed | Normal | Normal | Fast | Normal |
-| Testing | Your Choice	| Jasmine & karma | Q-unite | Karma & Mocha, Jest |
-| Documentation | Good | Good | Good | Good |
-| Popularity | Widely popular among developers | Widely popular among developers | More than 20,000 stars added on Github | More than 40.000 stars were added on GitHub during the year |
-| Best attraction | Virtual DOM | Oldest Framework | Principals First | Combination of React & Angular |
-| Companies using | Used by Facebook, Uber, Netflix, Twitter, Reddit, Paypal, Walmart, & others | Used by Google, Forbes, Wix, & weather.com | Netflix, LinkedIn, Sony & many more. | Used by Alibaba. Baidu, GitLab, & others |
+| **type** | Library to build UI | A framework | A framework | A framework |
+|**Why choose?**|	If you like all things JavaScript | If you love TypeScript | If you like all things JavaScript | Easy JavaScript & HTML |
+| **Backed By** | Facebook | Google | Community | Community | 
+|**Performance**|	Excellent | Fine | Slow in Rendering | Excellent |
+|**Data Binding** | One way | Two way | Two way | Two way |
+|**Widely used for** | Modern web & native app development (IOS and Android) | Large-scale and feature-rich app development | Web app development | Web and SPAs development |
+| **Learning Curve** | Easier than Angular | A steep learning curve | A steep learning curve | Small leaming curve |
+|**Model**| Based on virtual DOM (flux) |	Based on MVC | Based on MVVM | Based on virtual DOM (flux) |
+|**Community Support**| Facebook developers community | A large community of developers & supporters | A small community of developers | Open-source project sponsored through crowd-sourcing |
+| **Development  Speed** | Normal | Normal | Fast | Normal |
+| **Testing** | Your Choice	| Jasmine & karma | Q-unite | Karma & Mocha, Jest |
+| **Documentation** | Good | Good | Good | Good |
+| **Popularity** | Widely popular among developers | Widely popular among developers | More than 20,000 stars added on Github | More than 40.000 stars were added on GitHub during the year |
+|**Best attraction**| Virtual DOM | Oldest Framework | Principals First | Combination of React & Angular |
+| **Companies using** | Used by Facebook, Uber, Netflix, Twitter, Reddit, Paypal, Walmart, & others | Used by Google, Forbes, Wix, & weather.com | Netflix, LinkedIn, Sony & many more. | Used by Alibaba. Baidu, GitLab, & others |
 
 ##  Advantages of Ember JS
 * 	Ember JS comes with a powerful data layer that works well with Java.
@@ -128,7 +129,7 @@ Ember JS allows us to focus on building amazing applications without worrying ab
 This is only a small snippet of what you can do with Ember JS, but you have to try it out yourself to see the full power that Ember JS has to offer.
 
 To find more information about Ember JS check out the official docs via this link.
-https://guides.emberjs.com/release/tutorial/part-1/
+[link](https://guides.emberjs.com/release/tutorial/part-1/)
 
 I hope you enjoyed reading this article as much as I enjoyed writing it.
 
