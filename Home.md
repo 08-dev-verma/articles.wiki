@@ -89,7 +89,7 @@ In your terminal, type the following command while within the `todomvc` director
 
 The development server is available at `http://localhost:4200`, which you can use to see how far your work has progressed.
 
-## Tabular Difference between React JS, Angular JS,  Ember JS, and Vue JS
+##  Difference between React JS, Angular JS,  Ember JS, and Vue JS
 
 | Attributes | React JS | Angular JS | Ember JS | Vue JS |
 | :---: | :---: | :---: | :---: | :---: |
