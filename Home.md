@@ -1,4 +1,14 @@
 ###  Ember JS
+###  Pre-requisties
+###  Table of contents
+- Introduction
+- Use cases
+- Installing the Ember tooling
+- Installing the shared assets for TodoMVC projects
+- Difference between React JS, Angular JS,  Ember JS, and Vue JS
+- Advantages of Ember JS
+- Disadvantages of Ember JS
+- Conclusion 
 ### Introduction
 Ember.js is a free JavaScript client-side framework for designing web apps that is open source. It is a component-service framework that focuses on the overall online application development experience, eliminating minor variations between apps while remaining a current and lightweight overlay on top of native JavaScript. What does a component-service framework mean? Components, like those provided by other front-end frameworks like React, Vue, and Angular, are separate bundles of action, style, and HTML.
 ### Use cases
