@@ -15,7 +15,8 @@
 Ember.js is a free JavaScript client-side framework for designing web apps that is open source. It is a component-service framework that focuses on the entire online application development experience, eliminating the little differences across apps while maintaining a new and light layer on top of native JavaScript.  Ember also includes a lot of backward and forward compatibility, which makes it easier for businesses to keep up with the latest Ember versions and community-driven practices. 
 
 What is a component-service framework, exactly? Components, like those provided by React, Vue, and Angular, are separate bundles of functionality, style, and HTML. The service side provides a shared state, behavior, and an interface for connecting with other libraries or systems over a lengthy period of time. A service is something like the Router.
-you can also get the in-depth knowledge of Ember.js from [here.](https://guides.emberjs.com/release/tutorial/part-1/)
+
+For further information about Ember.js click [here.](https://guides.emberjs.com/release/tutorial/part-1/)
 
 ### Use cases
 EmberJS is a good choice for apps that want to have one or both of the following characteristics:
