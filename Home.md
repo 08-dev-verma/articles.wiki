@@ -28,7 +28,7 @@ EmberJS is a good choice for apps that want to have one or both of the following
     - "Best practices" supported by the community enable speedier long-term development.
 
     - Ember features well-defined norms that are beneficial for enforcing uniformity and assisting team members in swiftly catching up.
-### Installing the Ember tooling
+### Ember tooling installation
 Ember builds and scaffolds sections of your application using a command-line interface (CLI) tool.
 
 1.  Before you can install `ember-cli`, you'll need to have node and npm installed. If you don't already have node and npm installed, go [here](https://nodejs.org/en/download/) to learn how to do so.
@@ -66,8 +66,11 @@ This creates an application development environment that is ready for production
 - 	Automated testing environment that allows you to test like a user by running your tests in the browser.
 - 	CSS and JavaScript transpilation and minification for a production build.
 - 	The use of conventions to reduce the variations across applications (allowing easier mental context switching).
-	
-### Installing the shared assets for TodoMVC projects
+### let's build our Ember project	
+Before you can interact with your brand new project, you'll need a code editor. The [Ember Atlas](https://www.notion.so/Editors-Tooling-5da96f0b2baf4ce1bf3fd58e3b60c7f6) includes several tips on how to set up various editors if you don't already have one configured.
+[TodoMVC](https://todomvc.com/#:~:text=TodoMVC%20is%20a%20fabulous%20community,comparing%20JS%20libraries%20and%20frameworks.) is a basic to-do tracking app implemented in many different technologies.
+
+### TodoMVC projects: installing shared assets
 
 Installing shared assets, like we're going to do, isn't usually a compulsory step for new projects, but it does allow us to leverage existing shared CSS, which eliminates the need to guess what CSS is required to construct the TodoMVC styles.
 1.	To begin, open a terminal window and navigate to your `todomvc` directory, for example, cd todomvc in macOS/Linux
@@ -94,6 +97,7 @@ Installing shared assets, like we're going to do, isn't usually a compulsory ste
          app.import('node_modules/todomvc-common/base.css');
          app.import('node_modules/todomvc-app-css/index.css');
 ```
+The Ember Guides include a page on [Addons and Dependencies](https://guides.emberjs.com/release/addons-and-dependencies/) with further information on what `ember-cli-build.js` does, as well as various options to modify your build / pipeline.
 
 6.	Finally, find `app.css`, located at `app/styles/app.css`, and paste in the following:
 
