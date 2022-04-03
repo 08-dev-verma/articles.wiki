@@ -5,8 +5,9 @@
 ###  Table of contents
 - Introduction
 - Use cases
-- Installing the Ember tooling
-- Installing the shared assets for TodoMVC projects
+- Ember tooling installation
+- let's build our Ember project
+- TodoMVC projects: installing shared assets
 - Difference between React JS, Angular JS,  Ember JS, and Vue JS
 - Advantages of Ember JS
 - Disadvantages of Ember JS
