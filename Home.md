@@ -1,64 +1,58 @@
 ###  Ember JS
-###  Pre-requisties
-- You should know the basics of [HTML](https://www.w3schools.com/html/), [CSS](https://www.w3schools.com/css/default.asp), and [JavaScript](https://www.w3schools.com/js/default.asp), as well as how to use the [terminal/command line.](https://www.w3schools.com/whatis/whatis_cli.asp)
-- Ember makes strong use of advanced JavaScript features (such as classes, modules, and so on), so having a better understanding of them would be quite helpful.
+###  Pre-requisites
+- You should know the basics of HTML, CSS, JavaScript, and the command line.
+- Have a basic understanding of some JavaScript concepts like classes, modules, OOP, etc.
 ###  Table of contents
 - Introduction
-- Use cases
 - Ember tooling installation
 - let's build our Ember project
 - TodoMVC projects: installing shared assets
-- Difference between React JS, Angular JS,  Ember JS, and Vue JS
+- Difference between React JS and Ember JS
 - Advantages of Ember JS
 - Disadvantages of Ember JS
-- Conclusion 
+- Conclusion
+
+ Before diving into Ember.js let's have knowledge about the component service framework which is a key and fundamental concept of Ember.js.
+
+### Component Service Framework
+A component-service framework is a popular strategy adopted by companies to create complex UI by breaking it down into small and reusable components. This allows to : 
+- Rapidly increase the development rate as working on smaller component take less time.
+- Finding bugs is also easy as the code base is precise, small, and easily readable.
+
 ### Introduction
-Ember.js is a free JavaScript client-side framework for designing web apps that is open source. It is a component-service framework that focuses on the entire online application development experience, eliminating the little differences across apps while maintaining a new and light layer on top of native JavaScript.  Ember also includes a lot of backward and forward compatibility, which makes it easier for businesses to keep up with the latest Ember versions and community-driven practices. 
+Ember.js is a free JavaScript client-side framework for designing web apps that is open source. It is a component-service framework that focuses on the entire online application development experience while maintaining a light layer on top of native JavaScript.  Ember also includes a lot of backward and forward compatibilities, which makes it easier for businesses to keep up with the latest Ember versions and community-driven practices.
 
-What is a component-service framework, exactly? Components, like those provided by React, Vue, and Angular, are separate bundles of functionality, style, and HTML. The service side provides a shared state, behavior, and an interface for connecting with other libraries or systems over a lengthy period of time. A service is something like the Router.
+Backward and forward compatibilities in terms of software or hardware system that can successfully use interfaces and data from earlier versions of Ember API. To read more about it here is the [link](https://emberjs.com/releases/) to the official docs.
 
-For further information about Ember.js click [here.](https://guides.emberjs.com/release/tutorial/part-1/)
-
-### Use cases
-EmberJS is a good choice for apps that want to have one or both of the following characteristics:
-
-- Single-page apps, such as native-like web apps and progressive web apps (PWAs)
-    - Ember performs best when it is used to build your complete application's front end.
-
-- Improving technology stack cohesion across many teams
-    - "Best practices" supported by the community enable speedier long-term development.
-
-    - Ember features well-defined norms that are beneficial for enforcing uniformity and assisting team members in swiftly catching up.
 ### Ember tooling installation
 Ember builds and scaffolds sections of your application using a command-line interface (CLI) tool.
 
-1.  Before you can install `ember-cli`, you'll need to have node and npm installed. If you don't already have node and npm installed, go [here](https://nodejs.org/en/download/) to learn how to do so.
+-  Before you can install `ember-cli`, you'll need to have node and npm installed. If you don't already have node and npm installed, here is the [link](https://nodejs.org/en/download/) to the official docs.
 
-2.  To install `ember-cli`, put the following into your terminal:
+-  To install `ember-cli`, put the following into your terminal:
 
-```
-npm install -g ember-cli
-```
-
-The ember program, which is used to construct, build, develop, test, and scaffold your application, is provided via this tool in your terminal (run ember —help for a full list of commands and their options).
-
-3. 	To make a new application, type the following into your terminal. Inside the current directory, a new directory named `todomvc` is created, which contains the scaffolding for a new Ember app. Make sure you've gone to the correct spot in the terminal before running it.
-
-```
+```bash
  npm install -g ember-cli
 ```
+`ember-cli` (command line interface) is the official method for creating, building, testing, and serving the files that comprise an Ember app or addon.
 
 The ember program, which is used to construct, build, develop, test, and scaffold your application, is provided via this tool in your terminal (run ember —help for a full list of commands and their options).
 
-```  	  
-   ember new todomvc
+-	To make a new application, type the following into your terminal. Inside the current directory, a new directory named `example` is created, which contains the scaffolding for a new Ember app. Make sure you've gone to the correct spot in the terminal before running it.
+
+```bash
+ ember new example
 ```
    Or, on Windows:
+```bash
+ npx ember-cli new example
 ```
-   npx ember-cli new todomvc
+Once ember installation is compleate, check your ember version. You should see an output similar to this:
+```bash ember -v
+ember-cli: 2.16.2
+node: 7.4.0
+os: darwin x64
 ```
-
-
 This creates an application development environment that is ready for production and includes the following features by default:
 
 -	Live reloading development server.
@@ -68,7 +62,6 @@ This creates an application development environment that is ready for production
 - 	CSS and JavaScript transpilation and minification for a production build.
 - 	The use of conventions to reduce the variations across applications (allowing easier mental context switching).
 ### let's build our Ember project	
-Before you can interact with your brand new project, you'll need a code editor. The [Ember Atlas](https://www.notion.so/Editors-Tooling-5da96f0b2baf4ce1bf3fd58e3b60c7f6) includes several tips on how to set up various editors if you don't already have one configured.
 [TodoMVC](https://todomvc.com/#:~:text=TodoMVC%20is%20a%20fabulous%20community,comparing%20JS%20libraries%20and%20frameworks.) is a basic to-do tracking app implemented in many different technologies.
 
 ### TodoMVC projects: installing shared assets
@@ -121,27 +114,62 @@ In your terminal, type the following command while within the `todomvc` director
 ```
 The development server is available at `http://localhost:4200`, which you can use to see how far your work has progressed.
 
-###  Difference between React JS, Angular JS,  Ember JS, and Vue JS
+###  Difference between React JS and Ember JS
 
-| Attributes | React JS | Angular JS | Ember JS | Vue JS |
-| :---: | :---: | :---: | :---: | :---: |
-| **type** | Library to build UI | A framework | A framework | A framework |
-|**Why choose?**|	If you like all things JavaScript | If you love TypeScript | If you like all things JavaScript | Easy JavaScript & HTML |
-| **Backed By** | Facebook | Google | Community | Community | 
-|**Performance**|	Excellent | Fine | Slow in Rendering | Excellent |
-|**Data Binding** | One way | Two way | Two way | Two way |
-|**Widely used for** | Modern web & native app development (IOS and Android) | Large-scale and feature-rich app development | Web app development | Web and SPAs development |
-| **Learning Curve** | Easier than Angular | A steep learning curve | A steep learning curve | Small leaming curve |
-|**Model**| Based on virtual DOM (flux) |	Based on MVC | Based on MVVM | Based on virtual DOM (flux) |
-|**Community Support**| Facebook developers community | A large community of developers & supporters | A small community of developers | Open-source project sponsored through crowd-sourcing |
-| **Development  Speed** | Normal | Normal | Fast | Normal |
-| **Testing** | Your Choice	| Jasmine & karma | Q-unite | Karma & Mocha, Jest |
-| **Documentation** | Good | Good | Good | Good |
-| **Popularity** | Widely popular among developers | Widely popular among developers | More than 20,000 stars added on Github | More than 40.000 stars were added on GitHub during the year |
-|**Best attraction**| Virtual DOM | Oldest Framework | Principals First | Combination of React & Angular |
-| **Companies using** | Used by Facebook, Uber, Netflix, Twitter, Reddit, Paypal, Walmart, & others | Used by Google, Forbes, Wix, & weather.com | Netflix, LinkedIn, Sony & many more. | Used by Alibaba. Baidu, GitLab, & others |
+###  Performance
+###  React 
+- React is a JavaScript open-source toolkit that provides a full suite of lean architecture and component-based workflow.
+- It is a lightweight platform that is typically used for the display layer of an app while also complimenting other aspects of the app.
+- It allows you to reuse components and render JavaScript pages when you have a lot of them. All of this adds to the vehicle's quick speed and excellent performance.
 
-###  Advantages of Ember JS
+### Ember
+- This elephant moves slowly, especially when it comes to rendering. The observe and change recognition are far faster than Angular, however the first render is too slow.
+- Because change detection is slower, it enables for the development of large-scale applications with frequent updates.
+- It has an effect on the rendering, which makes it extremely sluggish for the first time. Ember works with the most complicated functionality, and the performance measure is different from others, due to the large number of components.
+
+###  Architecture
+### React
+- React JS doesn't come with a default architecture, so you'll have to rely on third-party frameworks like Redux and Flux. The React plus Flux architecture is frequently used to create web applications.
+- React JS is an excellent solution for developing client-side web apps if you want to design a seamless architecture.
+- The combination of React and Flux allows developers to create a competent web app that provides users with an exceptional user experience.
+
+### Ember
+- When you use Ember's most recent version, it comes with a component-service architecture. The earlier version of Ember, on the other hand, used the MVC design.
+
+- Ember could be a better alternative if you want to develop apps with more native functionality. Web projects with native capabilities stand out, and the greatest thing is that Ember also supports the GUI framework's URL functionality.
+
+- Ember JS may be said to be capable of handling the application's data interaction. It can adapt to a fast-paced development environment.
+
+### Code Maintainability
+### React
+- Another point of contrast is code maintainability, where React JS, thanks to its component-based design, can keep the application code structure. All of this minimises the complexity of the code and the time spent building apps.
+
+- You may emphasis UI features while designing apps with React JS. You may also develop custom hooks and reuse conditional logic many times.
+
+- You may separate application components in a certain way that aids React JS application development. You may break programmes into particular portions for accessibility and build easily tested components. 
+
+### Ember
+- Ember JS is a fantastic choice if you want to follow good development standards because it prioritises conventions over configuration. When you utilise Ember CLI and integrated tools for app development, you can keep your applications organised and follow standard configurations.
+
+- The Ember JS setup keeps the code clean and helps to simplify it. As a result, it guarantees that the code is properly organised. All of this helps to trouble-free debugging.
+
+- It allows you to access anyone's code that is simple to grasp and does not require the assistance of a developer.
+
+### User Experience
+### React 
+- React JS improves the user experience by properly matching development processes with design. You'll discover a number of developer-friendly designs here, where the core community is working hard to provide a uniform user experience.
+
+- Dedicated React JS developers in India must be wary of bloating web projects with needless code, a practice known as common abstraction.
+
+-  The nicest aspect is that React JS's component composition is written in such a way that minor changes don't create any issues or cause the entire codebase to break.
+
+### Ember
+- Ember JS is like a vast library of data and tools, therefore you'll find a lot of them here. You may use them all to create your web application however you like.
+
+- Ember CLI and add-ons may be used to construct a pre-testable user interface. They serve as simulated workers and APIs for user interface testing. When you utilise Ember CLI, you may take use of capabilities that aren't available by default.
+
+- More reusable user interface elements may be added with you. Ember JS provides a product-based design with proactive features, allowing it to provide a better user experience in huge projects.
+### Advantages of Ember JS
 -	Ember JS comes with a powerful data layer that works well with Java.
 - 	It comes with an object model that describes the underlying data and makes key-value observation easier.
 - 	The URL is supported by Ember JS. You also get user-friendly documentation and an API.
