@@ -129,12 +129,12 @@ The development server is available at `http://localhost:4200`, which you can us
 
 ###  Architecture
 ### React
-- React JS doesn't come with a default architecture, so you'll have to rely on third-party frameworks like Redux and Flux. The React plus Flux architecture is frequently used to create web applications.
+- React JS doesn't come with a default architecture, so you'll have to rely on third-party frameworks like [Redux](https://redux.js.org/) and [Flux](https://facebook.github.io/flux/). The React plus Flux architecture is frequently used to create web applications.
 - React JS is an excellent solution for developing client-side web apps if you want to design a seamless architecture.
 - The combination of React and Flux allows developers to create a competent web app that provides users with an exceptional user experience.
 
 ### Ember
-- When you use Ember's most recent version, it comes with a component-service architecture. The earlier version of Ember, on the other hand, used the MVC design.
+- When you use Ember's most recent version, it comes with a component-service architecture. Which we already discussed above.
 
 - Ember could be a better alternative if you want to develop apps with more native functionality. Web projects with native capabilities stand out, and the greatest thing is that Ember also supports the GUI framework's URL functionality.
 
@@ -142,16 +142,16 @@ The development server is available at `http://localhost:4200`, which you can us
 
 ### Code Maintainability
 ### React
-- Another point of contrast is code maintainability, where React JS, thanks to its component-based design, can keep the application code structure. All of this minimises the complexity of the code and the time spent building apps.
+- Another point of contrast is code maintainability, where React JS, thanks to its component-based design, can keep the application code structure. All of this minimizes the complexity of the code and the time spent building apps.
 
-- You may emphasis UI features while designing apps with React JS. You may also develop custom hooks and reuse conditional logic many times.
+- You may emphasize UI features while designing apps with React JS. You may also develop custom hooks and reuse conditional logic many times.
 
-- You may separate application components in a certain way that aids React JS application development. You may break programmes into particular portions for accessibility and build easily tested components. 
+- You may separate application components in a certain way that aids React JS application development. You may break programs into particular portions for accessibility and build easily tested components. 
 
 ### Ember
-- Ember JS is a fantastic choice if you want to follow good development standards because it prioritises conventions over configuration. When you utilise Ember CLI and integrated tools for app development, you can keep your applications organised and follow standard configurations.
+- Ember JS is a fantastic choice if you want to follow good development standards because it prioritizes conventions over configuration. When you utilize Ember CLI and integrated tools for app development, you can keep your applications organized and follow standard configurations.
 
-- The Ember JS setup keeps the code clean and helps to simplify it. As a result, it guarantees that the code is properly organised. All of this helps to trouble-free debugging.
+- The Ember JS setup keeps the code clean and helps to simplify it. As a result, it guarantees that the code is properly organized. All of this helps to trouble-free debugging.
 
 - It allows you to access anyone's code that is simple to grasp and does not require the assistance of a developer.
 
@@ -170,18 +170,22 @@ The development server is available at `http://localhost:4200`, which you can us
 
 - More reusable user interface elements may be added with you. Ember JS provides a product-based design with proactive features, allowing it to provide a better user experience in huge projects.
 ### Advantages of Ember JS
--	Ember JS comes with a powerful data layer that works well with Java.
-- 	It comes with an object model that describes the underlying data and makes key-value observation easier.
-- 	The URL is supported by Ember JS. You also get user-friendly documentation and an API.
-- 	When it comes to using Ember JS, you'll be able to take advantage of the best built-in features. You may tap into the collective wisdom of the software community and learn from others' experiences.
-- 	Ember JS is the greatest framework to work with for long-term thinkers since it provides stability without stagnation.
-- 	Ember JS has a quick boot time that aids server-side rendering, allowing search engines, curl, and other scrapers to access your project. 
+### Potent add-ons
+- Ember's package ecosystem is large and well-developed, so you can be confident in choosing the proper ones to solve your problems.
+- The framework has a dedicated website where all of the packages are organized and sorted, as well as detailed documentation and individual ratings.
+- It's also possible to make use of the standard NPM packages. Using the command "Ember add-on name," you may quickly build your add-on.
 
+###  Ember CLI
+- Ember's "Command Line Interface for Ambitious Web Applications" allows you to interface with the operating system of your machine. This will provide you with a project structure with lots of amazing add-ons, allowing for quick rebuilds and live reloads.
+- This is the main tool for producing codes, doing live recompilations, and running tests in the browser. Most well-known frameworks, like Ember, employ a CLI tool, showing its flexibility.
+- Ember CLI allows you to construct a full app in a short amount of time with only one command. It's also possible to figure out what functionalities the program has.
+
+### Community
+- The community is one of the aspects cited in the case of many well-known frameworks, and Ember JS is one of them. The debates that take place inside the community are completely transparent and accessible to the public. That's why community support of ember js is widespread and always welcomes any problem regarding the language and well-versed solutions.
+- In addition, the library has a large amount of documentation.
+- The Ember community meets on a regular basis in over 66 countries, with the most well-known being EmberConf in the United States and EmberFest in Europe.
 ### Disadvantages of Ember JS
-- 	When using Ember JS, you may come across a lot of old stuff that isn't working anymore.
-- 	When dealing with the Ember Js framework, you can't reuse the components.
-- 	Ember JS is one of the heaviest and most strict frameworks available.
-- 	It isn't appropriate for smaller tasks.
+
 ###  Conclusion        
 Ember JS allows us to focus on building amazing applications without worrying about the massive overhead that is required to keep an application up and running and it makes life so much easier when we work with complex data in Node.
 
