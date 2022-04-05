@@ -61,9 +61,10 @@ This creates an application development environment that is ready for production
 - 	Automated testing environment that allows you to test like a user by running your tests in the browser.
 - 	CSS and JavaScript transpilation and minification for a production build.
 - 	The use of conventions to reduce the variations across applications (allowing easier mental context switching).
-### let's build our Ember project	
-[TodoMVC](https://todomvc.com/#:~:text=TodoMVC%20is%20a%20fabulous%20community,comparing%20JS%20libraries%20and%20frameworks.) is a basic to-do tracking app implemented in many different technologies.
 
+Now after getting some idea about ember, let's see an example that will further clarify your idea about this amazing framework.
+
+### Example(Simple todo app)
 ### TodoMVC projects: installing shared assets
 
 Installing shared assets, like we're going to do, isn't usually a compulsory step for new projects, but it does allow us to leverage existing shared CSS, which eliminates the need to guess what CSS is required to construct the TodoMVC styles.
@@ -159,7 +160,7 @@ The development server is available at `http://localhost:4200`, which you can us
 ### React 
 - React JS improves the user experience by properly matching development processes with design. You'll discover a number of developer-friendly designs here, where the core community is working hard to provide a uniform user experience.
 
-- Dedicated React JS developers in India must be wary of bloating web projects with needless code, a practice known as common abstraction.
+- React also offers a lot of freedom to developers, but it's critical to use it effectively. You'll be in charge of ensuring that React is at the heart of your ecosystem.
 
 -  The nicest aspect is that React JS's component composition is written in such a way that minor changes don't create any issues or cause the entire codebase to break.
 
@@ -169,14 +170,18 @@ The development server is available at `http://localhost:4200`, which you can us
 - Ember CLI and add-ons may be used to construct a pre-testable user interface. They serve as simulated workers and APIs for user interface testing. When you utilise Ember CLI, you may take use of capabilities that aren't available by default.
 
 - More reusable user interface elements may be added with you. Ember JS provides a product-based design with proactive features, allowing it to provide a better user experience in huge projects.
+
+To know more about React here is the [link](https://reactjs.org/) to the official docs.
+
 ### Advantages of Ember JS
-### Potent add-ons
+### Detailed documentation
+
 - Ember's package ecosystem is large and well-developed, so you can be confident in choosing the proper ones to solve your problems.
 - The framework has a dedicated website where all of the packages are organized and sorted, as well as detailed documentation and individual ratings.
 - It's also possible to make use of the standard NPM packages. Using the command "Ember add-on name," you may quickly build your add-on.
 
 ###  Ember CLI
-- Ember's "Command Line Interface for Ambitious Web Applications" allows you to interface with the operating system of your machine. This will provide you with a project structure with lots of amazing add-ons, allowing for quick rebuilds and live reloads.
+- Ember's "Command Line Interface for Ambitious Web Applications" allows you to interface with the operating system of your machine. This will provide you with a project structure, allowing for quick rebuilds and live reloads.
 - This is the main tool for producing codes, doing live recompilations, and running tests in the browser. Most well-known frameworks, like Ember, employ a CLI tool, showing its flexibility.
 - Ember CLI allows you to construct a full app in a short amount of time with only one command. It's also possible to figure out what functionalities the program has.
 
@@ -185,6 +190,15 @@ The development server is available at `http://localhost:4200`, which you can us
 - In addition, the library has a large amount of documentation.
 - The Ember community meets on a regular basis in over 66 countries, with the most well-known being EmberConf in the United States and EmberFest in Europe.
 ### Disadvantages of Ember JS
+### Tough to learn
+- Beginner developers may find Ember to be tougher to grasp than React or Vue.
+- It is ideal for complex large-scale programs, but it may be overly hefty for basic small-scale apps.
+- The learning curve is steep for beginners.
+
+### Less in popularity
+- Ember has had a period of stagnation in popularity over the previous few years, and it has failed to attract any new developers.
+- Ember was also failed to gain a spot in Stackoverflow's Developer survey for the year 2020 and just 3.6 percent of active users in the State of JS Survey 2019. 
+- If things keep going this way, Svelte JS may soon surpass Ember.
 
 ###  Conclusion        
 Ember JS allows us to focus on building amazing applications without worrying about the massive overhead that is required to keep an application up and running and it makes life so much easier when we work with complex data in Node.
