@@ -1,3 +1,20 @@
+---
+layout: engineering-education
+status: publish
+published: false
+url: /intro-to-emberjs
+title: Introduction to Ember JS
+description: Ember.js is a free JavaScript web framework that follows the Model–View–View Model (MVVM) architecture. By combining popular idioms and best practises into the framework, developers may design scalable single-page web apps.
+author: dev-verma
+date: 2022-04-06 T00:00:00-13:23
+topics: [languages]
+excerpt_separator: <!--more-->
+images:
+
+  - url: /engineering-education/intro-to-emberjs
+    alt: Ember JS
+---
+
 ###  Ember JS
 ###  Pre-requisites
 - You should know the basics of HTML, CSS, JavaScript, and the command line.
