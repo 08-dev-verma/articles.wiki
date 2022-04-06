@@ -3,10 +3,9 @@
 - You should know the basics of HTML, CSS, JavaScript, and the command line.
 - Have a basic understanding of some JavaScript concepts like classes, modules, OOP, etc.
 ###  Table of contents
+- Component Service Framework
 - Introduction
 - Ember tooling installation
-- let's build our Ember project
-- TodoMVC projects: installing shared assets
 - Difference between React JS and Ember JS
 - Advantages of Ember JS
 - Disadvantages of Ember JS
@@ -64,56 +63,6 @@ This creates an application development environment that is ready for production
 
 Now after getting some idea about ember, let's see an example that will further clarify your idea about this amazing framework.
 
-### Example(Simple todo app)
-### TodoMVC projects: installing shared assets
-
-Installing shared assets, like we're going to do, isn't usually a compulsory step for new projects, but it does allow us to leverage existing shared CSS, which eliminates the need to guess what CSS is required to construct the TodoMVC styles.
-1.	To begin, open a terminal window and navigate to your `todomvc` directory, for example, cd todomvc in macOS/Linux
-
-2.	To add the common todomvc CSS to your app, use the following command
-
-```
-   npm install --save-dev todomvc-app-css todomvc-common
-```
-
-3.	Next, open the `ember-cli-build.js` file in your preferred code editor inside the todomvc directory (it's right there inside the root).
-
-4.	In `ember-cli-build.js`, find the following code:
-
-```
-     let app = new EmberApp(defaults, {
-      // Add options here
-     });
-```
-
-5.	Before saving the file, add the following lines underneath it:
-
-```
-         app.import('node_modules/todomvc-common/base.css');
-         app.import('node_modules/todomvc-app-css/index.css');
-```
-The Ember Guides include a page on [Addons and Dependencies](https://guides.emberjs.com/release/addons-and-dependencies/) with further information on what `ember-cli-build.js` does, as well as various options to modify your build / pipeline.
-
-6.	Finally, find `app.css`, located at `app/styles/app.css`, and paste in the following:
-
-
-```
-          :focus,
-         .view label:focus,
-         .todo-list li .toggle:focus + label,
-         .toggle-all:focus + label {
-          /* ! Important since the outline is intentionally disabled in todomvc styles. */
-          outline: #d86f95 solid !important;
-          }
-```
-This CSS overrides some of the styles supplied by the `todomvc-app-css` npm package, making it possible to see the keyboard focus. This goes a long way toward addressing one of the TodoMVC app's key accessibility issues.
-
-Starting the development server
-In your terminal, type the following command while within the `todomvc` directory to launch the app in development mode:
-```
-        ember server
-```
-The development server is available at `http://localhost:4200`, which you can use to see how far your work has progressed.
 
 ###  Difference between React JS and Ember JS
 
@@ -178,7 +127,7 @@ To know more about React here is the [link](https://reactjs.org/) to the officia
 
 - Ember's package ecosystem is large and well-developed, so you can be confident in choosing the proper ones to solve your problems.
 - The framework has a dedicated website where all of the packages are organized and sorted, as well as detailed documentation and individual ratings.
-- It's also possible to make use of the standard NPM packages. Using the command "Ember add-on name," you may quickly build your add-on.
+- It's also possible to make use of the standard NPM packages. Using the command "Ember add-on name," you may quickly build your add-on. Here is the [link](https://guides.emberjs.com/release/) for the detailed documentation.
 
 ###  Ember CLI
 - Ember's "Command Line Interface for Ambitious Web Applications" allows you to interface with the operating system of your machine. This will provide you with a project structure, allowing for quick rebuilds and live reloads.
